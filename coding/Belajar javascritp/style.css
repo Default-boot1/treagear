@@ -1,0 +1,34 @@
+:root {
+  --primary: #04202c;
+  --bg: #304040;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: var(--bg);
+  color: #c9d1c8;
+}
+
+/* NAVBAR START */
+
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--primary);
+  padding: 20px 5%;
+  transition: all 0.5s ease;
+}

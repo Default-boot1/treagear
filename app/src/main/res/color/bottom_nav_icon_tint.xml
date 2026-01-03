@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Warna saat item/ikon dipilih (checked) -->
+    <item android:color="@color/backgorund" android:state_checked="true" />
+    <!-- Ganti @color/purple_500 dengan warna primer aplikasi Anda -->
+
+    <!-- Warna default (saat tidak dipilih) -->
+    <item android:color="@color/backgorund" />
+    <!-- Ganti dengan warna abu-abu atau warna sekunder Anda -->
+</selector>
+    

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="8dp">
+
+    <!-- Nama dan Kuantitas -->
+    <TextView
+        android:id="@+id/tv_item_summary_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@+id/tv_item_summary_price"
+        android:layout_marginEnd="16dp"
+        android:textColor="@android:color/black"
+        android:textSize="14sp"
+        tools:text="2x Keyboard Retro Bluetooth" />
+
+    <!-- Total Harga per Item -->
+    <TextView
+        android:id="@+id/tv_item_summary_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:textColor="@android:color/black"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:text="Rp 900.000" />
+
+</RelativeLayout>

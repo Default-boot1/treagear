@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--box icon link-->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+    />
+    <style>
+      /*settingan font,background dan tampilan website*/
+
+      @import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap");
+
+      body {
+        margin: 5px;
+        padding: 5px;
+        background-image: url("html-background.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        font-family: "JetBrains Mono", monospace;
+        color: #e3e3e3;
+      }
+
+      /*setingan css image logo html dan bagian navbar*/
+      .logo {
+        background-image: url("html-logo-v3.png");
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        height: 96px;
+        width: 120px;
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+      .menu {
+        padding: 6px;
+        height: 30px;
+        background-color: #013a4d;
+        opacity: 0.7;
+        border-top: 2px solid #21c7df;
+        border-bottom: 2px solid #21c7df;
+        border-left: 2px solid #21c7df;
+        border-right: 2px solid #21c7df;
+        border-radius: 8px;
+      }
+      /*css bagian isi conten*/
+      .container {
+        width: 75%;
+        margin-top: 100px;
+        background-color: #013a4d;
+        border-radius: 6px;
+        padding-block: 20px;
+        padding-inline: 40px;
+        opacity: 0.9;
+        display: block;
+        justify-content: space-evenly;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 150px;
+      }
+      .article-left {
+        width: 60%;
+      }
+      .hero {
+        height: 500px;
+        background-image: url("penjelasan-html.jpg");
+        background-repeat: no-repeat;
+        justify-content: center;
+      }
+
+      /*css bagian footer*/
+      .footer {
+        display: flex;
+        opacity: 1;
+        background-color: #013a4d;
+        align-items: center;
+        justify-content: space-evenly;
+        padding-right: 25px;
+        padding-left: 25px;
+        padding-top: 13px;
+        border-radius: 6px;
+        border-top: 2px solid #21c7df;
+        border-bottom: 2px solid #21c7df;
+        border-left: 2px solid #21c7df;
+        border-right: 2px solid #21c7df;
+      }
+      .icon:link {
+        color: #21c7df;
+      }
+    </style>
+    <title>Belajar HTML by Andri_TM</title>
+  </head>
+
+  <body>
+    <!--codingan untuk tampilan navbar-->
+    <header>
+      <div class="menu"><div class="logo"></div></div>
+    </header>
+
+    <!--codingan untuk menampilkan content website-->
+    <div class="container">
+      <h1>APA ITU HTML?</h1>
+      <div class="hero"></div>
+      <h4>PENGERTIAN HTML</h4>
+      <p>
+        HTML (Hypertext Markup Language) adalah bahasa markup standar yang
+        digunakan untuk membuat struktur, isi dan tampilan sebuah halaman web.
+        HTML bisa diibaratkan seperti kerangka sebuah bangunan. Misalnya, dengan
+        HTML kita bisa menentukan tataletak suatu teks, gambar, dan tautan di
+        sebuah halaman web.
+      </p>
+      <p>
+        PERLU DI INGAT! HTML bukan bahasa pemrograman karena ia tidak bisa
+        menjalankan logika atau algoritma. HTML hanya digunakan untuk
+        mendefinisikan struktur dan format konten di halaman web, seperti
+        menampilkan teks, gambar, dan tautan. Sebaliknya, bahasa pemrograman
+        seperti JavaScript atau Python dapat melakukan perhitungan, membuat
+        keputusan, dan menjalankan proses yang dinamis. HTML hanya memberi tahu
+        browser bagaimana menampilkan informasi, bukan bagaimana mengolah atau
+        memanipulasi data.
+      </p>
+      <h4>FUNGSI HTML</h4>
+      <p>
+        1. <i><b>Struktur Konten</b></i> : HTML mendefinisikan struktur dan tata
+        letak halaman web dengan elemen-elemen seperti judul, paragraf, daftar,
+        tabel, dan gambar. <br />
+        2.<i><b>Tautan</b></i
+        >: HTML memungkinkan pembuatan hyperlink untuk menghubungkan berbagai
+        halaman atau situs web. <br />
+        3.<i><b>Formulir</b></i
+        >: HTML menyediakan elemen untuk membuat formulir yang memungkinkan
+        interaksi pengguna dengan aplikasi web.
+      </p>
+      <h4>CONTOH STRUKTUR HTML</h4>
+      <img
+        src="contoh-html.png"
+        alt="contoh-struktur-html"
+        width="450"
+        height="450"
+      />
+      <p>
+        1. <i><b>Elemen dan Tag</b></i
+        >: HTML menggunakan tag seperti &lt;html&gt, &lt;p&gt, &lt;a&gt, dan
+        img&gt untuk menentukan berbagai jenis konten dan struktur. Tag biasanya
+        terdiri dari pasangan tag pembuka dan penutup, seperti &lt;p&gt dan
+        &lt;/p&gt.<br />
+        2. <i><b>Atribut</b></i
+        >: Tag HTML dapat memiliki atribut yang memberikan informasi tambahan,
+        misalnya href pada tag &lt;a&gt untuk menentukan URL tujuan.<br />
+        3. <i><b>Dokumen HTML</b></i
+        >: Setiap halaman HTML dimulai dengan &lt;!DOCTYPE html&gt untuk
+        memastikan kompatibilitas dengan standar web, diikuti oleh elemen-elemen
+        utama seperti &lt;html&gt, &lt;head&gt, dan &lt;body&gt.
+      </p>
+      <h4>KESIMLPULAN</h4>
+      <p>
+        HTML adalah dasar dari web dan bekerja sama dengan CSS (Cascading Style
+        Sheets) untuk mengatur tampilan, serta JavaScript untuk menambah
+        interaktivitas. Namun, HTML tidak bisa melakukan perhitungan atau logika
+        seperti yang dilakukan oleh bahasa pemrograman seperti Python atau
+        JavaScript. HTML hanya "mengatur" bagaimana sebuah halaman web tampil,
+        tapi tidak bisa "memerintahkan" komputer untuk melakukan sesuatu.
+      </p>
+      <p>
+        Bayangkan kamu membuat sebuah situs web. HTML akan membantu kamu menata
+        teks dan gambar, tetapi jika kamu ingin halaman tersebut bisa merespon
+        klik tombol atau melakukan perhitungan, kamu butuh bahasa pemrograman.
+        Jadi, sangat penting untuk terus belajar koding agar kamu bisa membuat
+        halaman web yang interaktif dan dinamis.
+      </p>
+    </div>
+
+    <!--codingan untuk menampilkan bagian footer pada website-->
+    <div class="footer">
+      <div class="footer-left">
+        <a href="#"><img src="html-logo-v3.png" width="30%" /> </a>
+        <h5>AndriCode33</h5>
+        <h6>
+          Mulai belajar coding HTML, CSS, dan<br />JavaScript untuk membuat
+          website sesuai<br />
+          imajinasi dan kreatifitasmu.
+        </h6>
+        <div class="icon">
+          <a href="#"><i class="bx bxl-html5"></i></a>
+          <a href="#"><i class="bx bxl-css3"></i></a>
+          <a href="#"><i class="bx bxl-javascript"></i></a>
+          <a href="#"><i class="bx bxl-github"></i></a>
+        </div>
+      </div>
+
+      <div clas="footer-center">
+        <i class="bx bxs-map"></i>
+        <p><span>Indonesia</span> Jawa Barat, Bekasi</p>
+        <i class="bx bxs-phone"></i>
+        <p>+62 895-7071-89010</p>
+        <i class="bx bxl-gmail"></i>
+        <p><a href="#">adristyan01@gmail.com</a></p>
+      </div>
+
+      <div class="foter-rigth">
+        <h3>About</h3>
+        <h5>
+          Di website ini kita mempelajari tentang HTML.<br />
+          Mulai dari pengertian HTML, fungsi tag pada HTML dan cotoh codingan<br />
+          dasar yang bisa kalian coba sendiri. Harapan-nya agar kita bisa<br />
+          meningkatkan wawasan dan keahlian kita dalam bidang coding mengoding.
+        </h5>
+      </div>
+    </div>
+  </body>
+</html>

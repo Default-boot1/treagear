@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Warna latar belakang -->
+    <solid android:color="#ffff"/>
+
+    <!-- Sudut yang membulat -->
+    <corners android:radius="8dp"/>
+
+    <!-- Garis tepi (opsional, tapi bagus untuk detail) -->
+    <stroke
+        android:width="1dp"
+        android:color="@color/primary"/>
+
+</shape>

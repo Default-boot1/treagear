@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Memberi warna solid pada background tombol -->
+    <solid android:color="@color/black" />
+
+    <!-- Membuat sudut menjadi membulat -->
+    <corners android:radius="12dp" />
+
+</shape>
